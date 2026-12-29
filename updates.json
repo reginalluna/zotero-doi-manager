@@ -3,8 +3,8 @@
     "zoteroshortdoi@wiernik.org": {
       "updates": [
         {
-          "version": "2.2.0",
-          "update_link": "https://github.com/reginalluna/zotero-doi-manager/releases/download/v2.2.0/zotero-doi-manager-2.2.0.xpi",
+          "version": "2.2.1",
+          "update_link": "https://github.com/reginalluna/zotero-doi-manager/releases/download/v2.2.1/zotero-doi-manager-2.2.1.xpi",
           "applications": {
             "zotero": {
               "strict_min_version": "8.0",

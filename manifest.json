@@ -1,9 +1,10 @@
 {
   "manifest_version": 2,
   "name": "DOI Manager",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "description": "Plugin for fetching and validating DOI and shortDOI names",
-  "author": "Brenton M. Wiernik, Julius Bairaktaris",
+  "author": "reginaluna; based on Zotero DOI Manager by Brenton M. Wiernik, with work by Julius Bairaktaris",
+  "homepage_url": "https://github.com/reginalluna/zotero-doi-manager",
   "applications": {
     "zotero": {
       "id": "zoteroshortdoi@wiernik.org",

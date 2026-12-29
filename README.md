@@ -42,7 +42,7 @@ Monthly verification currently applies to My Library. Group libraries are not in
 ## Installation
 
 1. Open the [latest release](https://github.com/reginalluna/zotero-doi-manager/releases/latest).
-2. Download `zotero-doi-manager-2.2.0.xpi`.
+2. Download `zotero-doi-manager-2.2.1.xpi`.
 3. In Zotero, open **Tools → Plugins**.
 4. Open the gear menu and select **Install Plugin From File…**.
 5. Select the downloaded `.xpi` file.

@@ -38,4 +38,4 @@ jobs:
           gh release create "${TAG}" "${ASSET}" \
             --target "${GITHUB_SHA}" \
             --title "${TAG}" \
-            --notes "Adds automatic monthly DOI verification for My Library, including a preference to disable the schedule. Supports Zotero 8.0 through 10.0.*."
+            --notes "Shows the author and the GitHub page in the plugin details."
